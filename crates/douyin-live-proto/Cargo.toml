@@ -1,0 +1,22 @@
+[package]
+name = "douyin-live-proto"
+description = "Protocol framing and protobuf codecs for Douyin live messages"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+flate2.workspace = true
+prost.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[[test]]
+name = "synthetic_fixtures"
+path = "tests/synthetic_fixtures.rs"
+

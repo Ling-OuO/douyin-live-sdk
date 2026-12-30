@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "provenance": "synthetic",
+  "realPlatformCapture": false,
+  "description": "Deterministically generated protocol-shaped test frames. These are NOT captured, sanitized, or validated against a live Douyin service.",
+  "generator": "cargo run -p douyin-live-proto --example generate_synthetic_fixtures -- fixtures/synthetic/proto_v1",
+  "files": {
+    "heartbeat.bin": {
+      "kind": "application_heartbeat",
+      "payloadType": "hb"
+    },
+    "ack.bin": {
+      "kind": "ack",
+      "logId": "72623859790382856",
+      "payloadUtf8": "synthetic-internal-ext-1"
+    },
+    "response_chat_gzip.bin": {
+      "kind": "gzip_response",
+      "logId": "1229801703532086340",
+      "messages": [
+        "WebcastChatMessage",
+        "WebcastEmojiChatMessage",
+        "WebcastFansclubMessage",
+        "WebcastFutureSyntheticMessage"
+      ],
+      "needAck": true
+    },
+    "response_control_ended_gzip.bin": {
+      "kind": "gzip_response",
+      "logId": "6148933456521300104",
+      "messages": ["WebcastControlMessage"],
+      "controlStatus": 3,
+      "needAck": true
+    },
+    "response_room_events_gzip.bin": {
+      "kind": "gzip_response",
+      "logId": "9001",
+      "messages": [
+        "WebcastMemberMessage",
+        "WebcastInRoomBannerMessage",
+        "WebcastRoomStatsMessage",
+        "WebcastRanklistHourEntranceMessage",
+        "WebcastRoomUserSeqMessage",
+        "WebcastRoomRankMessage",
+        "WebcastLikeMessage",
+        "WebcastSocialMessage"
+      ],
+      "needAck": true
+    },
+    "invalid_gzip.bin": {
+      "kind": "malformed_gzip",
+      "expectedResult": "ProtocolError::InvalidGzip"
+    }
+  }
+}

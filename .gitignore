@@ -1,0 +1,21 @@
+/target/
+/target-release-verify/
+**/*.rs.bk
+.idea/
+.vscode/
+*.pem
+*.key
+*.log
+
+
+# Local verification output
+.local-probe/
+preview-*/
+*.sqlite
+*.sqlite-*
+
+.env
+.env.*
+*.pfx
+*.db*
+.running
