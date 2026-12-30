@@ -13,7 +13,7 @@
 4. WebFetcher 整体 AGPL-3.0，且部分混淆 JS 与 proto 原始权属不清；不得整文件或实质代码复制。
 5. Go、TS 与 Toolkit 的混淆签名脚本均不能因根目录 MIT/ISC/AGPL 声明而自动视为可复用。
 6. Java 仓库明确采用外部签名 Provider，设计可参考，但 `.env.example` 含疑似真实凭据，必须视为泄露且禁止使用。
-7. 新 SDK 已在根目录添加 MIT `LICENSE`；Rust 依赖已按 `Cargo.lock` 完成初次元数据扫描（见 `docs/dependency-licenses.md`），正式 SBOM/逐文件法务复核仍属发布前事项。
+7. 新 SDK 已在根目录添加 MITNC-1.0 `LICENSE`；Rust 依赖已按 `Cargo.lock` 完成初次元数据扫描（见 `docs/dependency-licenses.md`），正式 SBOM/逐文件法务复核仍属发布前事项。
 
 ## 2. 固定版本
 

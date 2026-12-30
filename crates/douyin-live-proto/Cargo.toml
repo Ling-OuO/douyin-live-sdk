@@ -4,7 +4,7 @@ description = "Protocol framing and protobuf codecs for Douyin live messages"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
-license.workspace = true
+license-file.workspace = true
 
 [dependencies]
 flate2.workspace = true

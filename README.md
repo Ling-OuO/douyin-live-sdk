@@ -83,6 +83,10 @@ Architecture, compatibility, protocol, test, performance, license, and integrati
 
 ## 许可证 | License
 
-新增 SDK 源码采用 MIT License，详见 LICENSE。参考仓库仅用于协议事实、行为契约和架构审计。
+新增 SDK 源码采用 [MITNC-1.0](LICENSE)。参考仓库仅用于协议事实、行为契约和架构审计。
 
-The SDK source is released under the MIT License. See LICENSE for details. Reference repositories are used for protocol facts, behavior contracts, and architecture research.
+The SDK source is released under the [MITNC-1.0](LICENSE). Reference repositories are used for protocol facts, behavior contracts, and architecture research.
+
+[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)（MIT + NO CLAUDE）适用于本版本的自有部分。再分发须保留版权、许可及第 2 节的排除条款。此前按 MIT 发布的版本仍适用当时的许可。
+
+MIT + NO CLAUDE applies to original work in this revision. Redistributions must preserve the copyright, permission notice and Section 2 exclusion. Earlier MIT releases retain their original terms. Third-party licenses remain unchanged.
